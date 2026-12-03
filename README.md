@@ -358,3 +358,8 @@ Viñeta MG996R: incorpora piñones metálicos y entrega un torque elevado (alred
 c) Manejo por código en Arduino
 En primer lugar, se explica cómo construir la señal de forma manual, sin recurrir a librerías: se mantiene el pin en HIGH durante el tiempo del pulso y en LOW el resto del ciclo de 20 ms. Si se busca llevarlo a ~90° con un pulso de 1450 µs, el pin permanece en alto 1450 µs y en bajo 18 550 µs (20 000 - 1450).
 En pruebas prácticas, el autor obtuvo estas correspondencias reales
+
+metas portafolio 
+
+1.tener el git hub más organizado y todas las evaluaciones 
+2.repasar lo visto en clase para mejorar la nota 
